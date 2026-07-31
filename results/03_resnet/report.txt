@@ -1,0 +1,10 @@
+               precision    recall  f1-score   support
+
+        Cargo     0.5545    0.8485    0.6707        66
+Passengership     0.6522    0.6250    0.6383        24
+       Tanker     0.4727    0.4194    0.4444        62
+          Tug     1.0000    0.5909    0.7429        66
+
+     accuracy                         0.6239       218
+    macro avg     0.6698    0.6209    0.6241       218
+ weighted avg     0.6769    0.6239    0.6246       218
