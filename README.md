@@ -1,4 +1,4 @@
-# DeepShip-DL-lab
+# DeepShip-CNN-ResNet_transfer
 
 基于 PyTorch 深度学习的水声船只目标识别，使用 DeepShip 数据集 + 梅尔频谱图 + CNN/ResNet。
 
